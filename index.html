@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Kendaraan Lengkap Merek Global & Harga</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>🌍 Katalog Kendaraan Lengkap Merek Global & Harga</h1>
+            <p class="tagline">Jelajahi Dunia Otomotif Tanpa Batas. Data, Harga, dan Spesifikasi Akurat dari Merek Global.</p>
+        </div>
+        
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#" class="nav-link current" data-page="beranda">Beranda</a></li> 
+                <li><a href="#" class="nav-link" data-page="tentang-kami">Tentang Kami</a></li>
+                <li><a href="#" class="nav-link" data-page="kategori-populer">Kategori Populer</a></li>
+                <li><a href="#" class="nav-link" data-page="hubungi-kami">Hubungi Kami</a></li>
+            </ul>
+        </nav>
+        </header>
+
+    <section class="controls-container">
+        <input type="text" id="search-bar" placeholder="Cari nama, merek, atau tipe kendaraan...">
+
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Semua Merek</button>
+            <button class="filter-btn" data-filter="Harian">Utilitas Harian</button>
+            <button class="filter-btn" data-filter="Premium">Premium</button>
+            <button class="filter-btn" data-filter="Supercar">Supercar</button>
+            <button class="filter-btn" data-filter="Niaga">Niaga</button>
+            <button class="filter-btn" data-filter="Motor">Motor</button>
+        </div>
+    </section>
+
+    <main id="vehicle-list"> 
+        <div class="loading-message">Memuat koleksi kendaraan...</div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Otomotif Global | Data Harga dan Spesifikasi</p>
+        <p>Website ini didesain dan dikembangkan oleh Zaki dan Fariz Kelas X(10) (SMK AMALIAH 1) Jurusan PPLG(RPL).</p>
+    </footer>
+
+    <dialog id="detail-modal">
+        <h2 id="modal-name"></h2>
+        <div id="modal-image-container">
+            <img id="modal-image" src="" alt="Gambar Kendaraan" class="modal-vehicle-img">
+        </div>
+        <div id="modal-content">
+            </div>
+        <button id="close-modal" class="modal-close-btn">Tutup</button>
+    </dialog>
+    
+    <script src="script.js"></script>
+</body>
+</html>
